@@ -1,0 +1,16 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/LordMoldy/part107-flashcards.git
+    commit_sha: 213b4dc2aa46c9e0a03ca299afc1b49c5a7bc8ff
+
+short_description: FAA Part 107 drone exam study - 206 verified flashcards, 10-question quiz, 60-question practice test, difficulty levels, shuffle and missed-card review.
+
+description: "@docs/catalog_description.md"
+
+changelog: "@docs/changelog.md"
+
+screenshots:
+  - screenshots/ss0.png
+  - screenshots/ss1.png
+  - screenshots/ss2.png
